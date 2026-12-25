@@ -10,7 +10,7 @@ die Versionierung folgt [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Geändert
 
-- Impressum: vollständige Anschrift statt „auf Anfrage“, wie es die AGB des Hosters (Stand 25.08.2026) für jede veröffentlichte Website verlangen. Kontakt-E-Mail jetzt bei Proton (nicht beim Hoster).
+- Impressum (online seit 2026-12-25, Version bleibt 1.3.0): vollständige Anschrift statt „auf Anfrage“, wie es die AGB des Hosters (Stand 25.08.2026) für jede veröffentlichte Website verlangen. Kontakt-E-Mail jetzt bei Proton (nicht beim Hoster).
 - Datenschutz: Anschrift beim Verantwortlichen, Serverstandort Deutschland beim Hosting, E-Mail-Postfach bei Proton AG (Schweiz) beim Kontakt.
 
 ### Intern
